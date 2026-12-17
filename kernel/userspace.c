@@ -34,25 +34,4 @@ void AddUser(string u, string p, int level) {
     i.username = u;
     UserIndex[index] = i;
     index++;
-    draw_log("Created User Named: ");
-    printf(u, 0xFFFFFF);
-    printf(" With password: ", 0xFFFFFF);
-    printf(p, 0xFFFFFF);
-    printf(" And Level: ", 0xFFFFFF);
-    switch (level)
-    {
-    case 0:
-        printf("0 (User)", 0xFFFFFF);
-        break;
-    case 1:
-        printf("1 (User With Admin)", 0xFFFFFF );
-        break;
-    case 2:
-        printf("2 (Root Level)", 0xFFFFFF);
-        break;
-    default:
-        printf("? (Invalid)", 0xFFFFFF);
-        break;
-    }
-    printf("\n", 0xFFFFFF);
 }
